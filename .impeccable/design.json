@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "title": "Design System: 3DView",
+  "extensions": {
+    "shadows": [
+      { "name": "dialog", "value": "0 16px 50px #122e352f", "purpose": "Диалог подтверждения; постоянные панели плоские." }
+    ],
+    "motion": [
+      { "name": "button-background", "value": "background .15s", "purpose": "Переход фона кнопки при наведении." }
+    ],
+    "breakpoints": [
+      { "name": "wide-min", "value": "1700px" },
+      { "name": "stacked-views-max", "value": "1150px" },
+      { "name": "mobile-max", "value": "760px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Основная кнопка",
+      "kind": "button",
+      "description": "Основное действие редактора.",
+      "html": "<button class=\"ds-primary\">Сохранить</button>",
+      "css": ".ds-primary{font:600 13px Manrope,'Segoe UI',sans-serif;background:var(--ink,#243b35);color:#fff;border:1px solid var(--ink,#243b35);border-radius:5px;padding:9px 12px;cursor:pointer;transition:background .15s}.ds-primary:hover{background:#3d584b}.ds-primary:focus-visible{outline:2px solid #aa5631;outline-offset:3px}.ds-primary:disabled{opacity:.5;cursor:default}"
+    },
+    {
+      "name": "Размер в метрах",
+      "kind": "input",
+      "description": "Числовое поле свойств с табличными цифрами.",
+      "html": "<label class=\"ds-label\">Длина, м<input class=\"ds-number\" type=\"number\" value=\"3\" step=\"0.1\"></label>",
+      "css": ".ds-label{display:flex;flex-direction:column;gap:7px;font:600 11px Manrope,'Segoe UI',sans-serif;color:var(--ink,#243b35)}.ds-number{font:13px Manrope,'Segoe UI',sans-serif;font-variant-numeric:tabular-nums;border:1px solid #cbd4c5;border-radius:4px;padding:9px 10px;background:#fff;color:var(--ink,#243b35);caret-color:var(--accent,#9b4c2b)}.ds-number:focus-visible{outline:2px solid #aa5631;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "overview": "Рабочий редактор: широкая область плана и 3D, слева инструменты, справа свойства.",
+    "keyCharacteristics": ["Светлая поверхность соответствует чертежу и белой модели.", "Подписи размеров в метрах непосредственно на плане, панели без декоративных карточек."],
+    "rules": [],
+    "dos": [],
+    "donts": []
+  }
+}
